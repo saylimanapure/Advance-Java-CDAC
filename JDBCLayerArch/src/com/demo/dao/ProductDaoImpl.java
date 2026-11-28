@@ -47,6 +47,28 @@ public class ProductDaoImpl implements ProductDao {
 
 		return null;
 	}
+
+
+	@Override
+	public boolean deleteById(int id) {
+		
+		try {
+			
+			String q = "Delete from Product where pid = ?";
+			PreparedStatement pst = con.prepareStatement(q);
+			pst.setInt(1, id);
+			
+			int i = pst.executeUpdate();
+			
+			return i >0;
+			
+			
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+		
+		return false;
+	}
 	
 	
 

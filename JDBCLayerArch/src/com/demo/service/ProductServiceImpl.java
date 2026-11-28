@@ -49,4 +49,11 @@ public class ProductServiceImpl implements ProductService {
 		return pdao.findAll();
 	}
 
+
+	@Override
+	public boolean deleteProductById(int id) {
+		
+		return pdao.deleteById(id);
+	}
+
 }

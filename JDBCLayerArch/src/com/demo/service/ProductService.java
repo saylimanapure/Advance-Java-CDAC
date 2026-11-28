@@ -9,4 +9,6 @@ public interface ProductService {
 
 	List<Product> displayall();
 
+	boolean deleteProductById(int id);
+
 }

@@ -10,4 +10,6 @@ public interface ProductDao {
 
 	List<Product> findAll();
 
+	boolean deleteById(int id);
+
 }

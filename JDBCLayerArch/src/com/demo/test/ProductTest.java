@@ -40,7 +40,14 @@ public class ProductTest {
 			}
 			
 			case 2 -> {
-				
+				System.out.println("Entter id for Delete");
+				int id = sc.nextInt();
+				boolean status = ps.deleteProductById(id);
+				if(status) {
+					System.out.println("Deleted Successully");
+				}else {
+					System.out.println("Something Wrong");
+				}
 			}
 			
 			case 3 -> {}
