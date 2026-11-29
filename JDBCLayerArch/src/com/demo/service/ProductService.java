@@ -11,4 +11,18 @@ public interface ProductService {
 
 	boolean deleteProductById(int id);
 
+	boolean updateProduct(Product p);
+
+	Product displaybyid(int id);
+
+	List<Product> displaybyprice(double price);
+
+	List<Product> displaybycid(int cid);
+
+	List<Product> displaySortedByPrice();
+
+	
+
+	
+
 }

@@ -12,4 +12,14 @@ public interface ProductDao {
 
 	boolean deleteById(int id);
 
+	boolean updatebyid(Product p);
+
+	Product displaybyid(int id);
+
+	List<Product> displaybyprice(double price);
+
+	List<Product> displaybycid(int cid);
+
+	List<Product> displaysortedproduct();
+
 }

@@ -3,9 +3,10 @@ import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.Scanner;
+
 import com.demo.dao.ProductDao;
-import com.demo.dao.*;
-import com.demo.model.*;
+import com.demo.dao.ProductDaoImpl;
+import com.demo.model.Product;
 
 public class ProductServiceImpl implements ProductService {
 	
@@ -54,6 +55,39 @@ public class ProductServiceImpl implements ProductService {
 	public boolean deleteProductById(int id) {
 		
 		return pdao.deleteById(id);
+	}
+
+
+	@Override
+	public boolean updateProduct(Product p) {
+		return pdao.updatebyid(p) ;
+	}
+
+
+	@Override
+	public Product displaybyid(int id) {
+		// TODO Auto-generated method stub
+		return pdao.displaybyid(id);
+	}
+
+
+	@Override
+	public List<Product> displaybyprice(double price) {
+	    return pdao.displaybyprice(price);
+	}
+
+
+	@Override
+	public List<Product> displaybycid(int cid) {
+		// TODO Auto-generated method stub
+		return pdao.displaybycid(cid);
+	}
+
+
+	@Override
+	public List<Product> displaySortedByPrice() {
+		// TODO Auto-generated method stub
+		return pdao.displaysortedproduct();
 	}
 
 }
