@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "https://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+
+	<session-factory>
+
+		<!-- JDBC Driver -->
+		<property name="hibernate.connection.driver_class">
+			com.mysql.cj.jdbc.Driver
+		</property>
+
+		<!-- Database URL -->
+		<property name="hibernate.connection.url">
+			jdbc:mysql://localhost:3306/dac80?useSSL=false
+		</property>
+
+		<!-- Database Username -->
+		<property name="hibernate.connection.username">
+			root
+		</property>
+
+		<!-- Database Password -->
+		<property name="hibernate.connection.password">
+			Workbench@1234
+		</property>
+
+		<!-- SQL Settings -->
+		<property name="hibernate.show_sql">true</property>
+		<property name="hibernate.format_sql">true</property>
+
+		<!-- Table Creation / Update -->
+		<property name="hibernate.hbm2ddl.auto">update</property>
+
+		<!-- Entity Mapping -->
+		<mapping class="com.demo.model.Myuser" />
+		
+
+	</session-factory>
+
+</hibernate-configuration>
