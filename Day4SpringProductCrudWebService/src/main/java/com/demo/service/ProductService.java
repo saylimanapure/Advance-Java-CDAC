@@ -10,4 +10,10 @@ public interface ProductService {
 
 	Product getById(int pid);
 
+	boolean insertNewProduct(Product p);
+
+	boolean updateProduct(Product p);
+
+	boolean deleteProduct(int pid);
+
 }

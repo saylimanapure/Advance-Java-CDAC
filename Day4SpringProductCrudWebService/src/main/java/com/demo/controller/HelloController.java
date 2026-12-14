@@ -11,10 +11,32 @@ public class HelloController {
 		System.out.println("HelloController");
 	}
 	
+		
 	@GetMapping("/hello")
 	public String sayHello() {
 		return "hello from hello Controller";
-		
 	}
+	
+	
+	
 
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 }

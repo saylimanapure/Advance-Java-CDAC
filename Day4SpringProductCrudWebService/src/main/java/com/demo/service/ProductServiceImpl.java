@@ -16,14 +16,34 @@ public class ProductServiceImpl implements ProductService{
 	
 	@Override
 	public List<Product> getallproduct() {
-		// TODO Auto-generated method stub
+	
 		return pdao.findallproduct();
 	}
 
+	
+	@Override
+	public boolean insertNewProduct(Product p) {
+
+		return pdao.saveProduct(p);
+	}
+	
 	@Override
 	public Product getById(int pid) {
-		// TODO Auto-generated method stub
+		
 		return pdao.findbyid(pid);
+	}
+	
+
+	@Override
+	public boolean updateProduct(Product p) {
+
+		return pdao.modifyProduct(p);
+	}
+
+	@Override
+	public boolean deleteProduct(int pid) {
+
+		return pdao.deleteProduct(pid);
 	}
 
 }

@@ -10,4 +10,10 @@ public interface ProductDao {
 
 	Product findbyid(int pid);
 
+	boolean saveProduct(Product p);
+
+	boolean modifyProduct(Product p);
+
+	boolean deleteProduct(int pid);
+
 }
