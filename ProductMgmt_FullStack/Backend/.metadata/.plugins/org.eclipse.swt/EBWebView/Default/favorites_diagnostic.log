@@ -1,0 +1,39 @@
+2026-12-19 02:46:22.200: [INFO] CurrentProfilePath: D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 02:46:22.200: [INFO] Profiles total count: 1
+2026-12-19 02:46:22.200: [INFO] Profile: name=Profile 1 path=D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-19 02:46:22.200: [INFO] LastUsedProfileDir: D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 02:46:22.200: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 02:46:22.200: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 02:46:22.200: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 02:46:22.200: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 02:46:25.551: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 02:52:51.642: [INFO] CurrentProfilePath: D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 02:52:51.642: [INFO] Profiles total count: 1
+2026-12-19 02:52:51.642: [INFO] Profile: name=Profile 1 path=D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T02:46:22.704Z
+2026-12-19 02:52:51.642: [INFO] LastUsedProfileDir: D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 02:52:51.642: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T02:46:22.704Z
+2026-12-19 02:52:51.642: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 02:52:51.642: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 02:52:51.642: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 02:52:51.642: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 02:52:58.407: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 02:54:55.999: [INFO] CurrentProfilePath: D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 02:54:55.999: [INFO] Profiles total count: 1
+2026-12-19 02:54:55.999: [INFO] Profile: name=Profile 1 path=D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T02:46:22.704Z
+2026-12-19 02:54:55.999: [INFO] LastUsedProfileDir: D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 02:54:55.999: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T02:46:22.704Z
+2026-12-19 02:54:55.999: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 02:54:55.999: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 02:54:55.999: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 02:54:55.999: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 02:55:06.767: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 02:58:44.771: [INFO] CurrentProfilePath: D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 02:58:44.771: [INFO] Profiles total count: 1
+2026-12-19 02:58:44.771: [INFO] Profile: name=Profile 1 path=D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T02:46:22.704Z
+2026-12-19 02:58:44.771: [INFO] LastUsedProfileDir: D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 02:58:44.771: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\ProductMgmt_FullStack\Backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T02:46:22.704Z
+2026-12-19 02:58:44.771: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 02:58:44.771: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 02:58:44.771: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 02:58:44.771: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 02:58:53.911: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
