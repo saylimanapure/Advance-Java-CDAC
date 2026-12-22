@@ -1,0 +1,49 @@
+package com.demo.Product_Service.service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.demo.Product_Service.dao.ProductDao;
+import com.demo.Product_Service.model.Product;
+
+@Service
+public class ProductServiceImpl implements ProductService{
+
+	@Autowired
+	private ProductDao pdao;
+	
+	@Override
+	public List<Product> getAllProducts() {
+		return pdao.findAll();
+	}
+	
+	@Override
+	public Product addProduct(Product p) {
+		
+		return pdao.save(p);
+		
+	}
+
+	@Override
+	public Product getProductById(int pid) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public boolean updateProduct(Product p) {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+	@Override
+	public void deleteProduct(int pid) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	
+
+}

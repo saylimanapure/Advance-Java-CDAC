@@ -1,0 +1,5 @@
+package com.demo.Product_Service.dao;
+
+public class ProductDao {
+
+}
